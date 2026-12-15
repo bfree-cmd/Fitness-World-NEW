@@ -70,16 +70,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/are-sleep-trackers-accurate/",
-    "path": "articles/are-sleep-trackers-accurate/index.html",
-    "image": "https://images.pexels.com/photos/3807624/pexels-photo-3807624.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Sleep Trackers: How Accurate Are They?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/are-smart-scales-worth-it/",
     "path": "articles/are-smart-scales-worth-it/index.html",
     "image": "https://images.pexels.com/photos/6544260/pexels-photo-6544260.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -130,16 +120,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/body-fat-scales-worth-it/",
-    "path": "articles/body-fat-scales-worth-it/index.html",
-    "image": "https://images.pexels.com/photos/262973/pexels-photo-262973.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Are At-Home Body-Fat Scales Worth It?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/breakfast-most-important-myth-check/",
     "path": "articles/breakfast-most-important-myth-check/index.html",
     "image": "https://images.pexels.com/photos/36518848/pexels-photo-36518848.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -180,16 +160,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/can-you-lose-muscle-on-glp1/",
-    "path": "articles/can-you-lose-muscle-on-glp1/index.html",
-    "image": "https://images.pexels.com/photos/3757376/pexels-photo-3757376.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Can You Lose Muscle on GLP-1 Medication?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/cgm-without-diabetes-worth-it/",
     "path": "articles/cgm-without-diabetes-worth-it/index.html",
     "image": "https://images.pexels.com/photos/6823495/pexels-photo-6823495.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -220,16 +190,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/collagen-joints-skin-muscle-evidence/",
-    "path": "articles/collagen-joints-skin-muscle-evidence/index.html",
-    "image": "https://images.pexels.com/photos/7445268/pexels-photo-7445268.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/collagen-powders-worth-it/",
     "path": "articles/collagen-powders-worth-it/index.html",
     "image": "https://images.pexels.com/photos/6544221/pexels-photo-6544221.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -237,16 +197,6 @@
     "selection": "featured",
     "width": 1600,
     "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/collagen-supplements-do-they-work/",
-    "path": "articles/collagen-supplements-do-they-work/index.html",
-    "image": "https://images.pexels.com/photos/36917062/pexels-photo-36917062.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Collagen Supplements: Evidence and Limits",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
     "type": "image/jpeg"
   },
   {
@@ -270,16 +220,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/creatine-after-40/",
-    "path": "articles/creatine-after-40/index.html",
-    "image": "https://images.pexels.com/photos/4720779/pexels-photo-4720779.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Senior man lifting a barbell during strength training.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/creatine-after-menopause/",
     "path": "articles/creatine-after-menopause/index.html",
     "image": "https://images.pexels.com/photos/13219986/pexels-photo-13219986.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -294,16 +234,6 @@
     "path": "articles/creatine-for-women/index.html",
     "image": "https://images.pexels.com/photos/903171/pexels-photo-903171.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "alt": "Creatine for Women: Benefits, Evidence & What to Know",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/creatine-gummies-vs-powder/",
-    "path": "articles/creatine-gummies-vs-powder/index.html",
-    "image": "https://images.pexels.com/photos/4587349/pexels-photo-4587349.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Creatine Gummies vs Powder: Which Is Better?",
     "selection": "featured",
     "width": 1600,
     "height": 1067,
@@ -370,16 +300,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/do-you-need-fiber-supplement/",
-    "path": "articles/do-you-need-fiber-supplement/index.html",
-    "image": "https://images.pexels.com/photos/6694154/pexels-photo-6694154.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Fiber Supplements: When Do They Help?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/do-you-need-multivitamin/",
     "path": "articles/do-you-need-multivitamin/index.html",
     "image": "https://images.pexels.com/photos/17891275/pexels-photo-17891275.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -417,16 +337,6 @@
     "selection": "featured",
     "width": 1600,
     "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/electrolyte-powders-do-you-need-them/",
-    "path": "articles/electrolyte-powders-do-you-need-them/index.html",
-    "image": "https://images.pexels.com/photos/6632328/pexels-photo-6632328.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Electrolyte Powders: Do You Actually Need Them?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
     "type": "image/jpeg"
   },
   {
@@ -547,16 +457,6 @@
     "selection": "featured",
     "width": 1600,
     "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/greens-powders-replace-vegetables/",
-    "path": "articles/greens-powders-replace-vegetables/index.html",
-    "image": "https://images.pexels.com/photos/29269831/pexels-photo-29269831.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Balanced bowl with quinoa, chickpeas and fresh vegetables.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1376,
     "type": "image/jpeg"
   },
   {
@@ -710,16 +610,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/losing-muscle-while-losing-weight/",
-    "path": "articles/losing-muscle-while-losing-weight/index.html",
-    "image": "https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "How Can You Tell If You're Losing Muscle While Losing Weight?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1063,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/lower-ldl-cholesterol-naturally/",
     "path": "articles/lower-ldl-cholesterol-naturally/index.html",
     "image": "https://fitnessworld.pro/assets/images/social-instagram-real-foods.webp",
@@ -760,30 +650,10 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/magnesium-glycinate-worth-it-sleep/",
-    "path": "articles/magnesium-glycinate-worth-it-sleep/index.html",
-    "image": "https://images.pexels.com/photos/14744699/pexels-photo-14744699.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Minimal supplement bottle with capsules on a neutral background.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1920,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/magnesium-sleep-evidence/",
     "path": "articles/magnesium-sleep-evidence/index.html",
     "image": "https://images.pexels.com/photos/9615246/pexels-photo-9615246.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "alt": "Man sleeping in bed in a softly lit bedroom.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/magnesium-sleep-what-evidence-says/",
-    "path": "articles/magnesium-sleep-what-evidence-says/index.html",
-    "image": "https://images.pexels.com/photos/7445308/pexels-photo-7445308.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Does Magnesium Actually Help You Sleep?",
     "selection": "featured",
     "width": 1600,
     "height": 1067,
@@ -824,16 +694,6 @@
     "path": "articles/menopause-supplements-evidence/index.html",
     "image": "https://images.pexels.com/photos/6539881/pexels-photo-6539881.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "alt": "Midlife women exercising together in a gym, representing menopause health and wellness.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/morning-light-improve-sleep/",
-    "path": "articles/morning-light-improve-sleep/index.html",
-    "image": "https://images.pexels.com/photos/7640997/pexels-photo-7640997.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Morning Light and Sleep: Why Timing Matters",
     "selection": "featured",
     "width": 1600,
     "height": 1067,
@@ -1000,16 +860,6 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/protein-glp1-without-shakes/",
-    "path": "articles/protein-glp1-without-shakes/index.html",
-    "image": "https://images.pexels.com/photos/6632286/pexels-photo-6632286.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Balanced protein bowl with tuna, eggs, chickpeas and vegetables.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/protein-menopause-what-changes/",
     "path": "articles/protein-menopause-what-changes/index.html",
     "image": "https://images.pexels.com/photos/7526013/pexels-photo-7526013.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -1034,26 +884,6 @@
     "path": "articles/protein-powder-vs-food/index.html",
     "image": "https://images.pexels.com/photos/3601098/pexels-photo-3601098.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "alt": "Protein Powder vs Food: Do You Actually Need a Supplement?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/protein-shakes-on-glp1/",
-    "path": "articles/protein-shakes-on-glp1/index.html",
-    "image": "https://images.pexels.com/photos/3850680/pexels-photo-3850680.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Do You Need Protein Shakes While Taking a GLP-1?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/protein-timing-after-40/",
-    "path": "articles/protein-timing-after-40/index.html",
-    "image": "https://images.pexels.com/photos/4939431/pexels-photo-4939431.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Protein Timing After 40: Does It Matter?",
     "selection": "featured",
     "width": 1600,
     "height": 1067,
@@ -1107,16 +937,6 @@
     "selection": "featured",
     "width": 1600,
     "height": 2400,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/regain-muscle-after-50/",
-    "path": "articles/regain-muscle-after-50/index.html",
-    "image": "https://images.pexels.com/photos/6922179/pexels-photo-6922179.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Older man lifting dumbbells in a gym.",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1068,
     "type": "image/jpeg"
   },
   {
@@ -1220,30 +1040,10 @@
     "type": "image/jpeg"
   },
   {
-    "route": "/articles/strength-training-after-menopause/",
-    "path": "articles/strength-training-after-menopause/index.html",
-    "image": "https://images.pexels.com/photos/20118561/pexels-photo-20118561.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Strength Training After Menopause: What Actually Matters?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 2398,
-    "type": "image/jpeg"
-  },
-  {
     "route": "/articles/strength-training-frequency-results/",
     "path": "articles/strength-training-frequency-results/index.html",
     "image": "https://images.pexels.com/photos/31255961/pexels-photo-31255961.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "alt": "How Often Should You Strength Train to Actually See Results?",
-    "selection": "featured",
-    "width": 1600,
-    "height": 1067,
-    "type": "image/jpeg"
-  },
-  {
-    "route": "/articles/strength-training-on-glp1/",
-    "path": "articles/strength-training-on-glp1/index.html",
-    "image": "https://images.pexels.com/photos/27609746/pexels-photo-27609746.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "alt": "Strength Training While Taking GLP-1s: Why It Matters",
     "selection": "featured",
     "width": 1600,
     "height": 1067,

@@ -131,19 +131,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/are-sleep-trackers-accurate/": {
-      "route": "/articles/are-sleep-trackers-accurate/",
-      "title": "Sleep Trackers: How Accurate Are They?",
-      "desc": "A sleep score can look medical because it is precise. Consumer wearables can estimate broad sleep patterns, but detailed sleep stages are less dependable than the screen suggests.",
-      "img": "/assets/images/pexels-cache/3807624-25f085b635.webp",
-      "focal": "center",
-      "alt": "Sleep Trackers: How Accurate Are They?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--are-sleep-trackers-accurate",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/are-smart-scales-worth-it/": {
       "route": "/articles/are-smart-scales-worth-it/",
       "title": "Are Smart Scales Worth It?",
@@ -209,19 +196,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/body-fat-scales-worth-it/": {
-      "route": "/articles/body-fat-scales-worth-it/",
-      "title": "Are At-Home Body-Fat Scales Worth It?",
-      "desc": "They can weigh you well. Their body-fat percentage is an estimate influenced by hydration and proprietary equations, not a home DXA scan.",
-      "img": "/assets/images/pexels-cache/262973-67c133ea7f.webp",
-      "focal": "center",
-      "alt": "Are At-Home Body-Fat Scales Worth It?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--body-fat-scales-worth-it",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/breakfast-most-important-myth-check/": {
       "route": "/articles/breakfast-most-important-myth-check/",
       "title": "Is Breakfast Really the Most Important Meal of the Day?",
@@ -274,19 +248,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/can-you-lose-muscle-on-glp1/": {
-      "route": "/articles/can-you-lose-muscle-on-glp1/",
-      "title": "Can You Lose Muscle on GLP-1 Medication?",
-      "desc": "Yes, lean mass can fall during GLP-1-assisted weight loss — but “lean mass” is not the same thing as pure muscle, and the size of the problem varies.",
-      "img": "/assets/images/pexels-cache/3757376-fe232085d3.webp",
-      "focal": "center",
-      "alt": "Can You Lose Muscle on GLP-1 Medication?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--can-you-lose-muscle-on-glp1",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/cgm-without-diabetes-worth-it/": {
       "route": "/articles/cgm-without-diabetes-worth-it/",
       "title": "Are Continuous Glucose Monitors Worth It If You Don't Have Diabetes?",
@@ -326,19 +287,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/collagen-joints-skin-muscle-evidence/": {
-      "route": "/articles/collagen-joints-skin-muscle-evidence/",
-      "title": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?",
-      "desc": "Collagen is sold as one powder for three very different outcomes. The evidence is more convincing for some joint and skin outcomes than for building muscle.",
-      "img": "/assets/images/pexels-cache/7445268-dd237c4524.webp",
-      "focal": "center",
-      "alt": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--collagen-joints-skin-muscle-evidence",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/collagen-powders-worth-it/": {
       "route": "/articles/collagen-powders-worth-it/",
       "title": "Are Collagen Powders Worth It?",
@@ -348,19 +296,6 @@
       "alt": "Are Collagen Powders Worth It?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--collagen-powders-worth-it",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/collagen-supplements-do-they-work/": {
-      "route": "/articles/collagen-supplements-do-they-work/",
-      "title": "Collagen Supplements: Evidence and Limits",
-      "desc": "Collagen research is more complicated than “works” or “doesn’t work.” Results differ by skin, joint and muscle outcomes, and study quality matters.",
-      "img": "/assets/images/pexels-cache/36917062-723caab71e.webp",
-      "focal": "center",
-      "alt": "Collagen Supplements: Evidence and Limits",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--collagen-supplements-do-they-work",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -391,19 +326,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/creatine-after-40/": {
-      "route": "/articles/creatine-after-40/",
-      "title": "Creatine After 40: What Does the Evidence Say?",
-      "desc": "Creatine is not only a bodybuilding supplement. Research in older adults suggests it can add modest benefits when paired with resistance training.",
-      "img": "/assets/images/pexels-cache/4720779-538ab934a4.webp",
-      "focal": "upper",
-      "alt": "Senior man lifting a barbell during strength training.",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--creatine-after-40",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/creatine-after-menopause/": {
       "route": "/articles/creatine-after-menopause/",
       "title": "Creatine After Menopause: Does It Actually Help?",
@@ -426,19 +348,6 @@
       "alt": "Creatine for Women: Benefits, Evidence & What to Know",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--creatine-for-women",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/creatine-gummies-vs-powder/": {
-      "route": "/articles/creatine-gummies-vs-powder/",
-      "title": "Creatine Gummies vs Powder: Which Is Better?",
-      "desc": "Gummies can be convenient, but powder makes it easier to see the dose and usually avoids paying a premium for the delivery format.",
-      "img": "/assets/images/pexels-cache/4587349-53bf015c9e.webp",
-      "focal": "center",
-      "alt": "Creatine Gummies vs Powder: Which Is Better?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--creatine-gummies-vs-powder",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -521,19 +430,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/do-you-need-fiber-supplement/": {
-      "route": "/articles/do-you-need-fiber-supplement/",
-      "title": "Fiber Supplements: When Do They Help?",
-      "desc": "If your diet already contains plenty of fiber-rich foods and your bowel habits are normal, probably not. A supplement is most useful when it solves a defined gap.",
-      "img": "/assets/images/pexels-cache/6694154-f717c545b6.webp",
-      "focal": "center",
-      "alt": "Fiber Supplements: When Do They Help?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--do-you-need-fiber-supplement",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/do-you-need-multivitamin/": {
       "route": "/articles/do-you-need-multivitamin/",
       "title": "Multivitamins: Who May Actually Benefit?",
@@ -582,19 +478,6 @@
       "alt": "Does Everyone Really Need 8 Hours of Sleep?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--eight-hours-sleep-myth-check",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/electrolyte-powders-do-you-need-them/": {
-      "route": "/articles/electrolyte-powders-do-you-need-them/",
-      "title": "Electrolyte Powders: Do You Actually Need Them?",
-      "desc": "Electrolytes matter, but that does not mean every workout or ordinary day requires a flavored electrolyte packet.",
-      "img": "/assets/images/pexels-cache/6632328-484a3384ab.webp",
-      "focal": "center",
-      "alt": "Electrolyte Powders: Do You Actually Need Them?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--electrolyte-powders-do-you-need-them",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -751,19 +634,6 @@
       "alt": "Greens Powder vs Multivitamin: Which Makes More Sense?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--greens-powder-vs-multivitamin",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/greens-powders-replace-vegetables/": {
-      "route": "/articles/greens-powders-replace-vegetables/",
-      "title": "Do Greens Powders Replace Vegetables?",
-      "desc": "Greens powders can add concentrated plant-derived nutrients, but that is not the same thing as replacing whole vegetables.",
-      "img": "/assets/images/pexels-cache/29269831-d999c5ccf3.webp",
-      "focal": "center",
-      "alt": "Balanced bowl with quinoa, chickpeas and fresh vegetables.",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--greens-powders-replace-vegetables",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -950,19 +820,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/losing-muscle-while-losing-weight/": {
-      "route": "/articles/losing-muscle-while-losing-weight/",
-      "title": "How Can You Tell If You're Losing Muscle While Losing Weight?",
-      "desc": "No home metric can perfectly separate fat from muscle. Strength trends, training performance and sensible body-composition measurements can tell a more useful story together.",
-      "img": "/assets/images/pexels-cache/1552252-987a4a8fe0.webp",
-      "focal": "center",
-      "alt": "How Can You Tell If You're Losing Muscle While Losing Weight?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--losing-muscle-while-losing-weight",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/lower-ldl-cholesterol-naturally/": {
       "route": "/articles/lower-ldl-cholesterol-naturally/",
       "title": "What Actually Helps Lower LDL Cholesterol Naturally?",
@@ -1015,19 +872,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/magnesium-glycinate-worth-it-sleep/": {
-      "route": "/articles/magnesium-glycinate-worth-it-sleep/",
-      "title": "Is Magnesium Glycinate Worth It for Sleep?",
-      "desc": "Magnesium glycinate is heavily marketed for sleep. Here is what the evidence supports, what remains uncertain, and whether the cost is justified.",
-      "img": "/assets/images/pexels-cache/14744699-6ccda0306b.webp",
-      "focal": "center",
-      "alt": "Minimal supplement bottle with capsules on a neutral background.",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--magnesium-glycinate-worth-it-sleep",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/magnesium-sleep-evidence/": {
       "route": "/articles/magnesium-sleep-evidence/",
       "title": "Magnesium for Sleep: What the Evidence Really Shows",
@@ -1037,19 +881,6 @@
       "alt": "Man sleeping in bed in a softly lit bedroom.",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--magnesium-sleep-evidence",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/magnesium-sleep-what-evidence-says/": {
-      "route": "/articles/magnesium-sleep-what-evidence-says/",
-      "title": "Does Magnesium Actually Help You Sleep?",
-      "desc": "Magnesium is heavily marketed for sleep. Human trials suggest possible benefit in some groups, but the evidence is limited and inconsistent.",
-      "img": "/assets/images/pexels-cache/7445308-c8822d1238.webp",
-      "focal": "center",
-      "alt": "Does Magnesium Actually Help You Sleep?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--magnesium-sleep-what-evidence-says",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -1089,19 +920,6 @@
       "alt": "Midlife women exercising together in a gym, representing menopause health and wellness.",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--menopause-supplements-evidence",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/morning-light-improve-sleep/": {
-      "route": "/articles/morning-light-improve-sleep/",
-      "title": "Morning Light and Sleep: Why Timing Matters",
-      "desc": "Morning light is a powerful timing cue for the circadian system, but “10 minutes of sunlight fixes sleep” is an oversimplification.",
-      "img": "/assets/images/pexels-cache/7640997-f8ec0fe3a8.webp",
-      "focal": "center",
-      "alt": "Morning Light and Sleep: Why Timing Matters",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--morning-light-improve-sleep",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -1314,19 +1132,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/protein-glp1-without-shakes/": {
-      "route": "/articles/protein-glp1-without-shakes/",
-      "title": "Can You Get Enough Protein on a GLP-1 Without Protein Shakes?",
-      "desc": "Protein powder is convenient, not compulsory. A food-first approach can work if smaller meals still add up to enough protein across the day.",
-      "img": "/assets/images/pexels-cache/6632286-82de3ecd18.webp",
-      "focal": "center",
-      "alt": "Balanced protein bowl with tuna, eggs, chickpeas and vegetables.",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--protein-glp1-without-shakes",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/protein-menopause-what-changes/": {
       "route": "/articles/protein-menopause-what-changes/",
       "title": "Protein and Menopause: What Changes and What Doesn’t?",
@@ -1362,32 +1167,6 @@
       "alt": "Protein Powder vs Food: Do You Actually Need a Supplement?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--protein-powder-vs-food",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/protein-shakes-on-glp1/": {
-      "route": "/articles/protein-shakes-on-glp1/",
-      "title": "Do You Need Protein Shakes While Taking a GLP-1?",
-      "desc": "A shake can solve a convenience problem. It is not a mandatory companion product for GLP-1 medication.",
-      "img": "/assets/images/pexels-cache/3850680-75c4aa8d7e.webp",
-      "focal": "center",
-      "alt": "Do You Need Protein Shakes While Taking a GLP-1?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--protein-shakes-on-glp1",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/protein-timing-after-40/": {
-      "route": "/articles/protein-timing-after-40/",
-      "title": "Protein Timing After 40: Does It Matter?",
-      "desc": "Total daily protein and resistance training do most of the heavy lifting. Timing can help, but it should organize a good diet rather than distract from one.",
-      "img": "/assets/images/pexels-cache/4939431-5e3ef11671.webp",
-      "focal": "center",
-      "alt": "Protein Timing After 40: Does It Matter?",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--protein-timing-after-40",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -1453,19 +1232,6 @@
       "alt": "Are Red-Light Therapy Devices Worth It?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--red-light-therapy-devices-worth-it",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/regain-muscle-after-50/": {
-      "route": "/articles/regain-muscle-after-50/",
-      "title": "Can You Regain Muscle You've Lost After 50?",
-      "desc": "Muscle lost through age, inactivity or a long break is not automatically gone for good. Older muscle can still respond to progressive resistance training.",
-      "img": "/assets/images/pexels-cache/6922179-2f8af9e6d1.webp",
-      "focal": "upper",
-      "alt": "Older man lifting dumbbells in a gym.",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--regain-muscle-after-50",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"
@@ -1587,19 +1353,6 @@
       "cardEligible": true,
       "pageFamily": "article"
     },
-    "/articles/strength-training-after-menopause/": {
-      "route": "/articles/strength-training-after-menopause/",
-      "title": "Strength Training After Menopause: What Actually Matters?",
-      "desc": "The useful question is not whether women can get stronger after menopause. They can. The question is how to train in a way that protects strength, muscle and function over time.",
-      "img": "/assets/images/pexels-cache/20118561-f13a86ea53.webp",
-      "focal": "upper",
-      "alt": "Strength Training After Menopause: What Actually Matters?",
-      "category": "PERIMENOPAUSE & MIDLIFE",
-      "id": "articles--strength-training-after-menopause",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
     "/articles/strength-training-frequency-results/": {
       "route": "/articles/strength-training-frequency-results/",
       "title": "How Often Should You Strength Train to Actually See Results?",
@@ -1609,19 +1362,6 @@
       "alt": "How Often Should You Strength Train to Actually See Results?",
       "category": "RELATED INVESTIGATIONS",
       "id": "articles--strength-training-frequency-results",
-      "type": "articles",
-      "cardEligible": true,
-      "pageFamily": "article"
-    },
-    "/articles/strength-training-on-glp1/": {
-      "route": "/articles/strength-training-on-glp1/",
-      "title": "Strength Training While Taking GLP-1s: Why It Matters",
-      "desc": "When body weight is falling, resistance training gives the body a reason to keep muscle. That is a different job from simply burning more calories.",
-      "img": "/assets/images/pexels-cache/27609746-d9004b445d.webp",
-      "focal": "upper",
-      "alt": "Strength Training While Taking GLP-1s: Why It Matters",
-      "category": "RELATED INVESTIGATIONS",
-      "id": "articles--strength-training-on-glp1",
       "type": "articles",
       "cardEligible": true,
       "pageFamily": "article"

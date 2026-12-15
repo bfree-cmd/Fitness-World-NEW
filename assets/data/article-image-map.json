@@ -46,11 +46,6 @@
       "focal": "center",
       "alt": "Are Greens Powders Actually Worth It?"
     },
-    "/articles/are-sleep-trackers-accurate/": {
-      "src": "/assets/images/article-are-sleep-trackers-accurate-unique.webp",
-      "focal": "center",
-      "alt": "Are Sleep Trackers Actually Accurate?"
-    },
     "/articles/are-smart-scales-worth-it/": {
       "src": "/assets/images/article-are-smart-scales-worth-it-unique.webp",
       "focal": "center",
@@ -76,11 +71,6 @@
       "focal": "center",
       "alt": "Blood Sugar Spikes: What They Mean and When They Matter"
     },
-    "/articles/body-fat-scales-worth-it/": {
-      "src": "/assets/images/article-body-fat-scales-worth-it-unique.webp",
-      "focal": "center",
-      "alt": "Are At-Home Body-Fat Scales Worth It?"
-    },
     "/articles/breakfast-most-important-myth-check/": {
       "src": "/assets/images/article-new-breakfast.webp",
       "focal": "center",
@@ -101,11 +91,6 @@
       "focal": "center",
       "alt": "When Should You Stop Drinking Caffeine for Better Sleep?"
     },
-    "/articles/can-you-lose-muscle-on-glp1/": {
-      "src": "/assets/images/article-can-you-lose-muscle-on-glp1-unique.webp",
-      "focal": "center",
-      "alt": "Can You Lose Muscle on GLP-1 Medication?"
-    },
     "/articles/cgm-without-diabetes-worth-it/": {
       "src": "/assets/images/article-new-blood-sugar.webp",
       "focal": "upper",
@@ -121,20 +106,10 @@
       "focal": "center",
       "alt": "Are Cold Plunges Worth It?"
     },
-    "/articles/collagen-joints-skin-muscle-evidence/": {
-      "src": "/assets/images/article-collagen-powders-worth-it-unique.webp",
-      "focal": "center",
-      "alt": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?"
-    },
     "/articles/collagen-powders-worth-it/": {
       "src": "/assets/images/article-collagen-powders-worth-it-unique.webp",
       "focal": "center",
       "alt": "Are Collagen Powders Worth It?"
-    },
-    "/articles/collagen-supplements-do-they-work/": {
-      "src": "/assets/images/article-collagen-powders-worth-it-unique.webp",
-      "focal": "center",
-      "alt": "Collagen Supplements: Do They Actually Work?"
     },
     "/articles/collagen-vs-protein-powder/": {
       "src": "/assets/images/article-collagen-vs-protein-powder-unique-library.webp",
@@ -146,11 +121,6 @@
       "focal": "center",
       "alt": "Does “Cortisol Face” Actually Exist?"
     },
-    "/articles/creatine-after-40/": {
-      "src": "/assets/images/article-waw-creatine.webp",
-      "focal": "upper",
-      "alt": "Senior man lifting a barbell during strength training."
-    },
     "/articles/creatine-after-menopause/": {
       "src": "/assets/images/article-creatine-after-menopause-unique.webp",
       "focal": "center",
@@ -160,11 +130,6 @@
       "src": "/assets/images/article-creatine-for-women-unique-library.webp",
       "focal": "upper",
       "alt": "Creatine for Women: Benefits, Evidence & What to Know"
-    },
-    "/articles/creatine-gummies-vs-powder/": {
-      "src": "/assets/images/article-creatine-gummies-vs-powder-unique-library.webp",
-      "focal": "center",
-      "alt": "Creatine Gummies vs Powder: Which Is Better?"
     },
     "/articles/creatine-hair-loss-evidence/": {
       "src": "/assets/images/article-waw-creatine.webp",
@@ -196,11 +161,6 @@
       "focal": "upper",
       "alt": "Adult outdoors holding a sore knee during a walk or exercise session."
     },
-    "/articles/do-you-need-fiber-supplement/": {
-      "src": "/assets/images/article-do-you-need-fiber-supplement-unique.webp",
-      "focal": "center",
-      "alt": "Do You Actually Need a Fiber Supplement?"
-    },
     "/articles/do-you-need-multivitamin/": {
       "src": "/assets/images/article-greens-powder-vs-multivitamin-unique.webp",
       "focal": "center",
@@ -220,11 +180,6 @@
       "src": "/assets/images/article-new-eight-hours.webp",
       "focal": "center",
       "alt": "Does Everyone Really Need 8 Hours of Sleep?"
-    },
-    "/articles/electrolyte-powders-do-you-need-them/": {
-      "src": "/assets/images/article-electrolyte-powders-worth-it-unique.webp",
-      "focal": "center",
-      "alt": "Electrolyte Powders: Do You Actually Need Them?"
     },
     "/articles/electrolyte-powders-worth-it/": {
       "src": "/assets/images/article-electrolyte-powders-worth-it-unique.webp",
@@ -285,11 +240,6 @@
       "src": "/assets/images/article-greens-powder-vs-multivitamin-unique.webp",
       "focal": "center",
       "alt": "Greens Powder vs Multivitamin: Which Makes More Sense?"
-    },
-    "/articles/greens-powders-replace-vegetables/": {
-      "src": "/assets/images/article-are-greens-powders-worth-it-unique-library.webp",
-      "focal": "center",
-      "alt": "Balanced bowl with quinoa, chickpeas and fresh vegetables."
     },
     "/articles/grip-strength-aging/": {
       "src": "/assets/images/article-why-muscle-matters-after-40-unique.webp",
@@ -361,11 +311,6 @@
       "focal": "center",
       "alt": "Does Lemon Water Actually Boost Metabolism?"
     },
-    "/articles/losing-muscle-while-losing-weight/": {
-      "src": "/assets/images/article-walking-enough-preserve-muscle-unique.webp",
-      "focal": "center",
-      "alt": "How Can You Tell If You're Losing Muscle While Losing Weight?"
-    },
     "/articles/lower-ldl-cholesterol-naturally/": {
       "src": "/assets/images/article-waw-lower-ldl.webp",
       "focal": "center",
@@ -386,20 +331,10 @@
       "focal": "center",
       "alt": "Magnesium Glycinate vs Citrate: Which Should You Choose?"
     },
-    "/articles/magnesium-glycinate-worth-it-sleep/": {
-      "src": "/assets/images/article-magnesium-sleep-evidence-unique-library.webp",
-      "focal": "center",
-      "alt": "Minimal supplement bottle with capsules on a neutral background."
-    },
     "/articles/magnesium-sleep-evidence/": {
       "src": "/assets/images/article-magnesium-sleep-evidence-unique-library.webp",
       "focal": "upper",
       "alt": "Man sleeping with a smartwatch nearby in a bedroom."
-    },
-    "/articles/magnesium-sleep-what-evidence-says/": {
-      "src": "/assets/images/article-magnesium-sleep-what-evidence-says-unique-library.webp",
-      "focal": "center",
-      "alt": "Does Magnesium Actually Help You Sleep?"
     },
     "/articles/massage-guns-worth-it/": {
       "src": "/assets/images/article-massage-guns-worth-it-unique.webp",
@@ -415,11 +350,6 @@
       "src": "/assets/images/article-menopause-supplements-evidence-unique.webp",
       "focal": "upper",
       "alt": "Midlife women exercising together in a gym, representing menopause health and wellness."
-    },
-    "/articles/morning-light-improve-sleep/": {
-      "src": "/assets/images/article-morning-light-sleep-unique-library.webp",
-      "focal": "center",
-      "alt": "Does Morning Light Actually Improve Sleep?"
     },
     "/articles/morning-light-sleep/": {
       "src": "/assets/images/article-morning-light-sleep-unique-library.webp",
@@ -501,11 +431,6 @@
       "focal": "center",
       "alt": "How Much Protein Do You Actually Need to Build Muscle?"
     },
-    "/articles/protein-glp1-without-shakes/": {
-      "src": "/assets/images/article-protein-shakes-on-glp1-unique.webp",
-      "focal": "center",
-      "alt": "Balanced protein bowl with tuna, eggs, chickpeas and vegetables."
-    },
     "/articles/protein-menopause-what-changes/": {
       "src": "/assets/images/article-protein-menopause-what-changes-unique.webp",
       "focal": "center",
@@ -520,16 +445,6 @@
       "src": "/assets/images/article-protein-powder-vs-food-unique-library.webp",
       "focal": "center",
       "alt": "Protein Powder vs Food: Do You Actually Need a Supplement?"
-    },
-    "/articles/protein-shakes-on-glp1/": {
-      "src": "/assets/images/article-protein-shakes-on-glp1-unique.webp",
-      "focal": "center",
-      "alt": "Do You Need Protein Shakes While Taking a GLP-1?"
-    },
-    "/articles/protein-timing-after-40/": {
-      "src": "/assets/images/article-protein-shakes-on-glp1-unique.webp",
-      "focal": "center",
-      "alt": "Protein Timing After 40: Does It Matter?"
     },
     "/articles/proteinmaxxing-do-you-need-that-much-protein/": {
       "src": "/assets/images/article-proteinmaxxing.webp",
@@ -555,11 +470,6 @@
       "src": "/assets/images/article-red-light-therapy-devices-worth-it-unique.webp",
       "focal": "center",
       "alt": "Are Red-Light Therapy Devices Worth It?"
-    },
-    "/articles/regain-muscle-after-50/": {
-      "src": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "focal": "upper",
-      "alt": "Older man lifting dumbbells in a gym."
     },
     "/articles/resistance-bands-vs-weights-after-40/": {
       "src": "/assets/images/article-resistance-bands-vs-weights-after-40-unique.webp",
@@ -606,20 +516,10 @@
       "focal": "center",
       "alt": "Soluble vs Insoluble Fiber: What Actually Matters?"
     },
-    "/articles/strength-training-after-menopause/": {
-      "src": "/assets/images/article-strength-training-after-menopause-unique.webp",
-      "focal": "upper",
-      "alt": "Strength Training After Menopause: What Actually Matters?"
-    },
     "/articles/strength-training-frequency-results/": {
       "src": "/assets/images/article-new-strength-frequency.webp",
       "focal": "center",
       "alt": "How Often Should You Strength Train to Actually See Results?"
-    },
-    "/articles/strength-training-on-glp1/": {
-      "src": "/assets/images/article-strength-training-on-glp1-unique.webp",
-      "focal": "upper",
-      "alt": "Strength Training While Taking GLP-1s: Why It Matters"
     },
     "/articles/supplements-women-after-40/": {
       "src": "/assets/images/article-supplements-women-after-40-unique.webp",

@@ -108,7 +108,7 @@
     "verdict_group": "Worth considering"
   },
   {
-    "slug": "strength-training-after-menopause",
+    "slug": "build-muscle-after-menopause",
     "claim": "Strength Training After Menopause: What Actually Matters?",
     "evidence": "STRONG",
     "verdict": "Strength training remains one of the highest-value habits after menopause for preserving strength and capability. Start with a manageable program and progress it rather than chasing a menopause-specific workout gimmick.",
@@ -237,18 +237,6 @@
     "source_count": 1,
     "territory": "Choose Smarter",
     "evidence_group": "Limited / Mixed",
-    "verdict_group": "Depends"
-  },
-  {
-    "slug": "are-sleep-trackers-accurate",
-    "claim": "Are Sleep Trackers Actually Accurate?",
-    "evidence": "MODERATE",
-    "verdict": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret.",
-    "summary": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret.",
-    "category": "Recovery",
-    "source_count": 2,
-    "territory": "Live Healthier",
-    "evidence_group": "Moderate",
     "verdict_group": "Depends"
   },
   {

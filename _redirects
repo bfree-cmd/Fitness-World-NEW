@@ -11,6 +11,48 @@
 /netlify.toml /404.html 404!
 /AGENTS.md /404.html 404!
 
+# 2026-12-15 duplicate-article consolidation (merged into one guide per topic)
+/articles/magnesium-sleep-what-evidence-says/ /articles/magnesium-sleep-evidence/ 301!
+/articles/magnesium-sleep-what-evidence-says /articles/magnesium-sleep-evidence/ 301!
+/articles/magnesium-glycinate-worth-it-sleep/ /articles/magnesium-sleep-evidence/ 301!
+/articles/magnesium-glycinate-worth-it-sleep /articles/magnesium-sleep-evidence/ 301!
+/articles/morning-light-improve-sleep/ /articles/morning-light-sleep/ 301!
+/articles/morning-light-improve-sleep /articles/morning-light-sleep/ 301!
+/articles/creatine-gummies-vs-powder/ /articles/are-creatine-gummies-worth-it/ 301!
+/articles/creatine-gummies-vs-powder /articles/are-creatine-gummies-worth-it/ 301!
+/articles/electrolyte-powders-do-you-need-them/ /articles/electrolyte-powders-worth-it/ 301!
+/articles/electrolyte-powders-do-you-need-them /articles/electrolyte-powders-worth-it/ 301!
+/articles/body-fat-scales-worth-it/ /articles/are-smart-scales-worth-it/ 301!
+/articles/body-fat-scales-worth-it /articles/are-smart-scales-worth-it/ 301!
+/articles/are-sleep-trackers-accurate/ /articles/sleep-stage-tracker-accuracy/ 301!
+/articles/are-sleep-trackers-accurate /articles/sleep-stage-tracker-accuracy/ 301!
+/articles/losing-muscle-while-losing-weight/ /articles/preserve-muscle-while-losing-weight/ 301!
+/articles/losing-muscle-while-losing-weight /articles/preserve-muscle-while-losing-weight/ 301!
+/articles/do-you-need-fiber-supplement/ /articles/fiber-supplements-vs-food/ 301!
+/articles/do-you-need-fiber-supplement /articles/fiber-supplements-vs-food/ 301!
+/articles/collagen-supplements-do-they-work/ /articles/collagen-powders-worth-it/ 301!
+/articles/collagen-supplements-do-they-work /articles/collagen-powders-worth-it/ 301!
+/articles/collagen-joints-skin-muscle-evidence/ /articles/collagen-powders-worth-it/ 301!
+/articles/collagen-joints-skin-muscle-evidence /articles/collagen-powders-worth-it/ 301!
+/articles/greens-powders-replace-vegetables/ /articles/are-greens-powders-worth-it/ 301!
+/articles/greens-powders-replace-vegetables /articles/are-greens-powders-worth-it/ 301!
+/articles/protein-timing-after-40/ /articles/protein-breakfast-after-40/ 301!
+/articles/protein-timing-after-40 /articles/protein-breakfast-after-40/ 301!
+/articles/protein-glp1-without-shakes/ /articles/protein-on-glp1/ 301!
+/articles/protein-glp1-without-shakes /articles/protein-on-glp1/ 301!
+/articles/protein-shakes-on-glp1/ /articles/protein-on-glp1/ 301!
+/articles/protein-shakes-on-glp1 /articles/protein-on-glp1/ 301!
+/articles/can-you-lose-muscle-on-glp1/ /articles/protect-muscle-on-glp1/ 301!
+/articles/can-you-lose-muscle-on-glp1 /articles/protect-muscle-on-glp1/ 301!
+/articles/strength-training-on-glp1/ /articles/protect-muscle-on-glp1/ 301!
+/articles/strength-training-on-glp1 /articles/protect-muscle-on-glp1/ 301!
+/articles/regain-muscle-after-50/ /articles/build-muscle-after-50/ 301!
+/articles/regain-muscle-after-50 /articles/build-muscle-after-50/ 301!
+/articles/strength-training-after-menopause/ /articles/build-muscle-after-menopause/ 301!
+/articles/strength-training-after-menopause /articles/build-muscle-after-menopause/ 301!
+/articles/creatine-after-40/ /articles/creatine-healthy-aging-evidence/ 301!
+/articles/creatine-after-40 /articles/creatine-healthy-aging-evidence/ 301!
+
 # FITNESS WORLD V13.8 EXACT PEXELS SAME-ORIGIN IMAGE CACHE
 /assets/images/pexels-cache/13621287-1d72cdb40e.webp /.netlify/images?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F13621287%2Fpexels-photo-13621287.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1280&fm=webp 200!
 /assets/images/pexels-cache/17604925-49f5fe97a0.webp /.netlify/images?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F17604925%2Fpexels-photo-17604925.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1280&fm=webp 200!

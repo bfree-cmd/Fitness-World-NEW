@@ -146,36 +146,6 @@
       "current_verdict": "For most people, greens powder is optional convenience, not a substitute for fruits and vegetables. Spend first on a varied diet; judge any powder by transparent ingredients, dose, testing and a specific reason for using it."
     },
     {
-      "id": "are-sleep-trackers-accurate",
-      "claim": "Are Sleep Trackers Actually Accurate?",
-      "aliases": [
-        "Are Sleep Trackers Actually Accurate",
-        "are sleep trackers accurate",
-        "Sleep Trackers Actually Accurate",
-        "sleep trackers accurate"
-      ],
-      "keywords": [
-        "sleep",
-        "trackers",
-        "accurate"
-      ],
-      "category": "Understand Your Data",
-      "parent_url": "/understand-your-data/",
-      "evidence": "MODERATE",
-      "supported": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret.",
-      "takeaway": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/are-sleep-trackers-accurate/",
-      "title": "Are Sleep Trackers Actually Accurate?",
-      "description": "A sleep score can look medical because it is precise. Consumer wearables can estimate broad sleep patterns, but detailed sleep stages are less dependable than the screen suggests.",
-      "image": "/assets/images/article-sleep.webp",
-      "verdict_history": [],
-      "follow_id": "are-sleep-trackers-accurate",
-      "current_verdict": "Sleep trackers can be useful for self-monitoring, but the stage-by-stage precision is easy to overinterpret."
-    },
-    {
       "id": "are-smart-scales-worth-it",
       "claim": "Are Smart Scales Worth It?",
       "aliases": [
@@ -284,51 +254,6 @@
       "current_verdict": "Berberine and semaglutide are not evidence-equivalent weight-loss interventions. Calling berberine “nature’s Ozempic” substantially overstates what clinical trials show."
     },
     {
-      "id": "body-fat-scales-worth-it",
-      "claim": "Are At-Home Body-Fat Scales Worth It?",
-      "aliases": [
-        "Are At-Home Body-Fat Scales Worth It",
-        "body fat scales worth it",
-        "At-Home Body-Fat Scales Worth It",
-        "body fat scales at home"
-      ],
-      "keywords": [
-        "body",
-        "fat",
-        "scales",
-        "at",
-        "home"
-      ],
-      "category": "Worth It?",
-      "parent_url": "/worth-it/",
-      "evidence": "LIMITED",
-      "supported": "At-home body-fat scales are trend tools, not diagnostic tools. The body-weight function is usually more reliable than the body-composition story.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "At-home body-fat scales are trend tools, not diagnostic tools. The body-weight function is usually more reliable than the body-composition story.",
-      "takeaway": "At-home body-fat scales are trend tools, not diagnostic tools. The body-weight function is usually more reliable than the body-composition story.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/body-fat-scales-worth-it/",
-      "title": "Are At-Home Body-Fat Scales Worth It?",
-      "description": "They can weigh you well. Their body-fat percentage is an estimate influenced by hydration and proprietary equations, not a home DXA scan.",
-      "image": "/assets/images/article-new-blood-sugar.webp",
-      "buy": {
-        "purpose": "Are At-Home Body-Fat Scales Worth It?",
-        "benefit": "Unclear",
-        "cost": "High",
-        "verdict": "Maybe",
-        "before_you_buy": "At-home body-fat scales are trend tools, not diagnostic tools. The body-weight function is usually more reliable than the body-composition story."
-      },
-      "verdict_history": [],
-      "follow_id": "body-fat-scales-worth-it",
-      "current_verdict": "At-home body-fat scales are trend tools, not diagnostic tools. The body-weight function is usually more reliable than the body-composition story.",
-      "better_alternative": {
-        "consider": "Use the scale mainly for body-weight and longer-term trend tracking rather than treating body-fat readings as diagnostic.",
-        "why": "The reviewed verdict says at-home body-fat scales are trend tools and their weight function is usually more reliable than the body-composition estimate.",
-        "url": "/articles/body-fat-scales-worth-it/",
-        "cta": "LEARN MORE →"
-      }
-    },
-    {
       "id": "build-muscle-after-50",
       "claim": "Can You Build Muscle After 50?",
       "aliases": [
@@ -393,43 +318,6 @@
         "url": "/articles/build-muscle-after-menopause/",
         "cta": "LEARN MORE →"
       }
-    },
-    {
-      "id": "can-you-lose-muscle-on-glp1",
-      "claim": "Can You Lose Muscle on GLP-1 Medication?",
-      "aliases": [
-        "Can You Lose Muscle on GLP-1 Medication",
-        "can you lose muscle on glp1",
-        "You Lose Muscle on GLP-1 Medication",
-        "lose muscle glp1 glp 1 medication",
-        "glp1 muscle loss",
-        "ozempic muscle loss",
-        "will ozempic make me lose muscle",
-        "protect muscle glp1"
-      ],
-      "keywords": [
-        "lose",
-        "muscle",
-        "glp1",
-        "glp",
-        "1",
-        "medication"
-      ],
-      "category": "GLP-1 Nutrition & Muscle",
-      "parent_url": "/glp1-nutrition-muscle/",
-      "evidence": "MODERATE",
-      "supported": "Trials show that a portion of weight loss can come from lean mass. Lean mass includes muscle but also water, organs and other non-fat tissue. Reviews generally find that fat loss remains the dominant component.",
-      "uncertain": "A body-composition scan can provide context, but day-to-day smart-scale muscle estimates are too noisy to settle the question.",
-      "verdict": "Muscle loss is a legitimate concern during substantial weight loss, not a reason to panic. It is a reason to make muscle preservation part of the treatment plan.",
-      "takeaway": "Muscle loss is a legitimate concern during substantial weight loss, not a reason to panic. It is a reason to make muscle preservation part of the treatment plan.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/can-you-lose-muscle-on-glp1/",
-      "title": "Can You Lose Muscle on GLP-1 Medication?",
-      "description": "Yes, lean mass can fall during GLP-1-assisted weight loss — but “lean mass” is not the same thing as pure muscle, and the size of the problem varies.",
-      "image": "/assets/images/article-new-blood-sugar.webp",
-      "verdict_history": [],
-      "follow_id": "can-you-lose-muscle-on-glp1",
-      "current_verdict": "Muscle loss is a legitimate concern during substantial weight loss, not a reason to panic. It is a reason to make muscle preservation part of the treatment plan."
     },
     {
       "id": "cgm-without-diabetes-worth-it",
@@ -519,40 +407,6 @@
       "current_verdict": "Cold plunges can be useful for short-term recovery and preference, but the broad wellness claims outrun the evidence."
     },
     {
-      "id": "collagen-joints-skin-muscle-evidence",
-      "claim": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?",
-      "aliases": [
-        "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up",
-        "collagen joints skin muscle evidence",
-        "collagen joints skin muscle evidence claims hold up"
-      ],
-      "keywords": [
-        "collagen",
-        "joints",
-        "skin",
-        "muscle",
-        "evidence",
-        "claims",
-        "hold",
-        "up"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "MIXED / OUTCOME-SPECIFIC",
-      "supported": "Collagen is not one evidence story. Trials suggest benefits for some skin measures and for pain/function in knee osteoarthritis. Muscle claims are less convincing and often appear when collagen is combined with exercise. For muscle protein quality, collagen is not equivalent to a complete high-quality protein.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Collagen has a reasonable evidence case for some joint and skin outcomes. It is a weaker choice if the main goal is building or preserving muscle.",
-      "takeaway": "Collagen has a reasonable evidence case for some joint and skin outcomes. It is a weaker choice if the main goal is building or preserving muscle.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/collagen-joints-skin-muscle-evidence/",
-      "title": "Collagen for Joints vs Skin vs Muscle: Which Claims Hold Up?",
-      "description": "Collagen is sold as one powder for three very different outcomes. The evidence is more convincing for some joint and skin outcomes than for building muscle.",
-      "image": "/photos/7445268/pexels-photo-7445268.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "verdict_history": [],
-      "follow_id": "collagen-joints-skin-muscle-evidence",
-      "current_verdict": "Collagen has a reasonable evidence case for some joint and skin outcomes. It is a weaker choice if the main goal is building or preserving muscle."
-    },
-    {
       "id": "collagen-powders-worth-it",
       "claim": "Are Collagen Powders Worth It?",
       "aliases": [
@@ -596,36 +450,6 @@
         "url": "/articles/collagen-vs-protein-powder/",
         "cta": "LEARN MORE →"
       }
-    },
-    {
-      "id": "collagen-supplements-do-they-work",
-      "claim": "Collagen Supplements: Do They Actually Work?",
-      "aliases": [
-        "Collagen Supplements: Do They Actually Work",
-        "collagen supplements do they work",
-        "collagen supplements they work"
-      ],
-      "keywords": [
-        "collagen",
-        "supplements",
-        "they",
-        "work"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "MIXED",
-      "supported": "This rating applies to the main claim examined on this page. Individual outcomes can have stronger or weaker evidence.",
-      "uncertain": "Some randomized trials report improvements in skin hydration, elasticity or joint symptoms, but the evidence is not uniformly convincing. A 2025 meta-analysis found that apparent skin benefits disappeared in higher-quality or non-industry-funded subgroups.",
-      "verdict": "Some randomized trials report improvements in skin hydration, elasticity or joint symptoms, but the evidence is not uniformly convincing. A 2025 meta-analysis found that apparent skin benefits disappeared in higher-quality or non-industry-funded subgroups.",
-      "takeaway": "Collagen may have useful effects for some skin or joint outcomes, but confidence falls when study quality and industry funding are considered. It is not a replacement for complete dietary protein when muscle is the goal.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/collagen-supplements-do-they-work/",
-      "title": "Collagen Supplements: Do They Actually Work?",
-      "description": "Collagen research is more complicated than “works” or “doesn’t work.” Results differ by skin, joint and muscle outcomes, and study quality matters.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "verdict_history": [],
-      "follow_id": "collagen-supplements-do-they-work",
-      "current_verdict": "Some randomized trials report improvements in skin hydration, elasticity or joint symptoms, but the evidence is not uniformly convincing. A 2025 meta-analysis found that apparent skin benefits disappeared in higher-quality or non-industry-funded subgroups."
     },
     {
       "id": "collagen-vs-protein-powder",
@@ -696,36 +520,6 @@
       "current_verdict": "Cortisol can affect appearance when it is pathologically elevated. “Cortisol face” as a casual visual diagnosis is not evidence-based."
     },
     {
-      "id": "creatine-after-40",
-      "claim": "Creatine After 40: What Does the Evidence Say?",
-      "aliases": [
-        "Creatine After 40: What Does the Evidence Say",
-        "creatine after 40",
-        "creatine 40 evidence say"
-      ],
-      "keywords": [
-        "creatine",
-        "40",
-        "evidence",
-        "say"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "STRONG",
-      "supported": "Creatine monohydrate can improve strength and lean-mass gains from resistance training. Evidence is especially established in younger adults, but randomized trials and meta-analyses in older adults also show added benefits. The important qualifier is that creatine works best as an addition to training, not as a replacement for it.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "For adults over 40 who resistance train, creatine monohydrate is one of the better-supported optional supplements. Training, adequate protein and total diet still matter more than the supplement.",
-      "takeaway": "For adults over 40 who resistance train, creatine monohydrate is one of the better-supported optional supplements. Training, adequate protein and total diet still matter more than the supplement.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/creatine-after-40/",
-      "title": "Creatine After 40: What Does the Evidence Say?",
-      "description": "Creatine is not only a bodybuilding supplement. Research in older adults suggests it can add modest benefits when paired with resistance training.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "verdict_history": [],
-      "follow_id": "creatine-after-40",
-      "current_verdict": "For adults over 40 who resistance train, creatine monohydrate is one of the better-supported optional supplements. Training, adequate protein and total diet still matter more than the supplement."
-    },
-    {
       "id": "creatine-after-menopause",
       "claim": "Creatine After Menopause: Does It Actually Help?",
       "aliases": [
@@ -793,43 +587,6 @@
       "verdict_history": [],
       "follow_id": "creatine-for-women",
       "current_verdict": "Women who resistance train can reasonably consider creatine monohydrate for strength and training support. Claims about hormones, menopause, mood or cognition should be judged separately because the evidence is not equally strong."
-    },
-    {
-      "id": "creatine-gummies-vs-powder",
-      "claim": "Creatine Gummies vs Powder: Which Is Better?",
-      "aliases": [
-        "Creatine Gummies vs Powder: Which Is Better",
-        "creatine gummies vs powder",
-        "creatine gummies powder better"
-      ],
-      "keywords": [
-        "creatine",
-        "gummies",
-        "powder",
-        "better"
-      ],
-      "category": "Worth It?",
-      "parent_url": "/worth-it/",
-      "evidence": "MODERATE",
-      "supported": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste.",
-      "takeaway": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/creatine-gummies-vs-powder/",
-      "title": "Creatine Gummies vs Powder: Which Is Better?",
-      "description": "Gummies can be convenient, but powder makes it easier to see the dose and usually avoids paying a premium for the delivery format.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "buy": {
-        "purpose": "Creatine Gummies vs Powder: Which Is Better?",
-        "benefit": "Unclear",
-        "cost": "Varies",
-        "verdict": "Maybe",
-        "before_you_buy": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste."
-      },
-      "verdict_history": [],
-      "follow_id": "creatine-gummies-vs-powder",
-      "current_verdict": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste."
     },
     {
       "id": "creatine-hair-loss-evidence",
@@ -1043,35 +800,6 @@
       "current_verdict": "Curcumin may modestly improve pain and function in knee osteoarthritis, but formulations vary and the evidence should not be generalized to every inflammatory condition."
     },
     {
-      "id": "do-you-need-fiber-supplement",
-      "claim": "Do You Actually Need a Fiber Supplement?",
-      "aliases": [
-        "Do You Actually Need a Fiber Supplement",
-        "do you need fiber supplement",
-        "You Actually Need a Fiber Supplement",
-        "fiber supplement"
-      ],
-      "keywords": [
-        "fiber",
-        "supplement"
-      ],
-      "category": "Worth It?",
-      "parent_url": "/worth-it/",
-      "evidence": "MODERATE",
-      "supported": "Fiber supplements can be useful and inexpensive, but “most people eat too little fiber” is not the same as “everyone needs a supplement.”",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Fiber supplements can be useful and inexpensive, but “most people eat too little fiber” is not the same as “everyone needs a supplement.”",
-      "takeaway": "Fiber supplements can be useful and inexpensive, but “most people eat too little fiber” is not the same as “everyone needs a supplement.”",
-      "last_reviewed": "August 2026",
-      "url": "/articles/do-you-need-fiber-supplement/",
-      "title": "Do You Actually Need a Fiber Supplement?",
-      "description": "If your diet already contains plenty of fiber-rich foods and your bowel habits are normal, probably not. A supplement is most useful when it solves a defined gap.",
-      "image": "/assets/images/article-new-fiber.webp",
-      "verdict_history": [],
-      "follow_id": "do-you-need-fiber-supplement",
-      "current_verdict": "Fiber supplements can be useful and inexpensive, but “most people eat too little fiber” is not the same as “everyone needs a supplement.”"
-    },
-    {
       "id": "do-you-need-multivitamin",
       "claim": "Do You Actually Need a Multivitamin?",
       "aliases": [
@@ -1143,48 +871,6 @@
       "verdict_history": [],
       "follow_id": "eat-low-appetite-glp1",
       "current_verdict": "With low appetite on a GLP-1, prioritize nutrient-dense, tolerable foods: protein first, fluids consistently, and fiber gradually. Persistent inability to eat or drink needs clinical guidance."
-    },
-    {
-      "id": "electrolyte-powders-do-you-need-them",
-      "claim": "Electrolyte Powders: Do You Actually Need Them?",
-      "aliases": [
-        "Electrolyte Powders: Do You Actually Need Them",
-        "electrolyte powders do you need them",
-        "electrolyte powders them"
-      ],
-      "keywords": [
-        "electrolyte",
-        "powders",
-        "them"
-      ],
-      "category": "Worth It?",
-      "parent_url": "/worth-it/",
-      "evidence": "STRONG",
-      "supported": "Electrolytes such as sodium and potassium are essential. The marketing question is different: do you need a special powder to obtain them? Often, no.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "For normal daily hydration and shorter workouts, water plus a normal diet is usually enough. Electrolyte drinks become more useful with prolonged heavy sweating, heat exposure or specific clinical circumstances.",
-      "takeaway": "For normal daily hydration and shorter workouts, water plus a normal diet is usually enough. Electrolyte drinks become more useful with prolonged heavy sweating, heat exposure or specific clinical circumstances.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/electrolyte-powders-do-you-need-them/",
-      "title": "Electrolyte Powders: Do You Actually Need Them?",
-      "description": "Electrolytes matter, but that does not mean every workout or ordinary day requires a flavored electrolyte packet.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "buy": {
-        "purpose": "Electrolyte Powders: Do You Actually Need Them?",
-        "benefit": "Unclear",
-        "cost": "Varies",
-        "verdict": "Maybe",
-        "before_you_buy": "For normal daily hydration and shorter workouts, water plus a normal diet is usually enough. Electrolyte drinks become more useful with prolonged heavy sweating, heat exposure or specific clinical circumstances."
-      },
-      "verdict_history": [],
-      "follow_id": "electrolyte-powders-do-you-need-them",
-      "current_verdict": "For normal daily hydration and shorter workouts, water plus a normal diet is usually enough. Electrolyte drinks become more useful with prolonged heavy sweating, heat exposure or specific clinical circumstances.",
-      "better_alternative": {
-        "consider": "For ordinary daily hydration and shorter workouts, start with water plus a normal diet.",
-        "why": "The reviewed takeaway says electrolyte drinks become more useful mainly with prolonged heavy sweating, heat exposure or specific clinical circumstances.",
-        "url": "/articles/electrolyte-powders-do-you-need-them/",
-        "cta": "LEARN MORE →"
-      }
     },
     {
       "id": "electrolyte-powders-worth-it",
@@ -1510,51 +1196,6 @@
       "current_verdict": "For a defined micronutrient gap, a transparent supplement makes more sense. For general health, neither product should replace food."
     },
     {
-      "id": "greens-powders-replace-vegetables",
-      "claim": "Do Greens Powders Replace Vegetables?",
-      "aliases": [
-        "Do Greens Powders Replace Vegetables",
-        "greens powders replace vegetables",
-        "greens powder instead of vegetables",
-        "greens powder replace vegetables",
-        "green powder vegetables"
-      ],
-      "keywords": [
-        "greens",
-        "powders",
-        "replace",
-        "vegetables"
-      ],
-      "category": "Supplement Evidence Index",
-      "parent_url": "/supplement-evidence/",
-      "evidence": "LIMITED",
-      "supported": "Fruit-and-vegetable concentrates can raise blood levels of some vitamins and plant compounds in studies, but whole fruit and vegetable intake also changes fiber intake and the overall dietary pattern in ways a powder does not reproduce.",
-      "uncertain": "Products vary widely in ingredients and doses, and there is little evidence that a typical greens powder reproduces the long-term health effects of eating a varied diet rich in whole vegetables and fruit.",
-      "verdict": "No. A greens powder may supplement a diet, but the evidence does not support treating it as a nutritional replacement for vegetables.",
-      "takeaway": "Use greens powders, if you use them at all, as an optional supplement—not permission to stop buying, preparing or eating whole vegetables and fruit.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/greens-powders-replace-vegetables/",
-      "title": "Do Greens Powders Replace Vegetables?",
-      "description": "Greens powders can add concentrated plant-derived nutrients, but that is not the same thing as replacing whole vegetables.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "buy": {
-        "purpose": "Do Greens Powders Replace Vegetables?",
-        "benefit": "Unclear",
-        "cost": "Varies",
-        "verdict": "Maybe",
-        "before_you_buy": "No. A greens powder may supplement a diet, but the evidence does not support treating it as a nutritional replacement for vegetables."
-      },
-      "verdict_history": [],
-      "follow_id": "greens-powders-replace-vegetables",
-      "current_verdict": "No. A greens powder may supplement a diet, but the evidence does not support treating it as a nutritional replacement for vegetables.",
-      "better_alternative": {
-        "consider": "Whole vegetables and fruit as the foundation of the diet.",
-        "why": "The reviewed Fitness World takeaway says greens powders may supplement a diet, but should not replace whole vegetables and fruit.",
-        "url": "/articles/greens-powders-replace-vegetables/",
-        "cta": "LEARN MORE →"
-      }
-    },
-    {
       "id": "grip-strength-aging",
       "claim": "Does Grip Strength Really Tell You How Well You're Aging?",
       "aliases": [
@@ -1748,39 +1389,6 @@
       "current_verdict": "Lemon water is hydration with flavor. It is not a proven metabolism booster."
     },
     {
-      "id": "losing-muscle-while-losing-weight",
-      "claim": "How Can You Tell If You're Losing Muscle While Losing Weight?",
-      "aliases": [
-        "How Can You Tell If You're Losing Muscle While Losing Weight",
-        "losing muscle while losing weight",
-        "Can You Tell If You're Losing Muscle While Losing Weight",
-        "losing muscle weight tell if re"
-      ],
-      "keywords": [
-        "losing",
-        "muscle",
-        "weight",
-        "tell",
-        "if",
-        "re"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "MODERATE",
-      "supported": "You usually cannot know from scale weight alone. Body-composition scans can estimate lean tissue, but each method has limitations. In everyday life, a combination of strength, training performance, body measurements and—when appropriate—more formal body-composition testing is more useful than one number.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Scale weight cannot tell you whether you are losing muscle. Use strength and performance trends plus appropriately interpreted body-composition measures, and prioritize resistance training and adequate protein.",
-      "takeaway": "Scale weight cannot tell you whether you are losing muscle. Use strength and performance trends plus appropriately interpreted body-composition measures, and prioritize resistance training and adequate protein.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/losing-muscle-while-losing-weight/",
-      "title": "How Can You Tell If You're Losing Muscle While Losing Weight?",
-      "description": "No home metric can perfectly separate fat from muscle. Strength trends, training performance and sensible body-composition measurements can tell a more useful story together.",
-      "image": "/photos/1552252/pexels-photo-1552252.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "verdict_history": [],
-      "follow_id": "losing-muscle-while-losing-weight",
-      "current_verdict": "Scale weight cannot tell you whether you are losing muscle. Use strength and performance trends plus appropriately interpreted body-composition measures, and prioritize resistance training and adequate protein."
-    },
-    {
       "id": "magnesium-claims-evidence",
       "claim": "Magnesium Supplements: Which Claims Actually Have Evidence?",
       "aliases": [
@@ -1873,56 +1481,6 @@
       "current_verdict": "Citrate is well established as a supplemental form and can have a laxative effect. Glycinate may be easier for some people to tolerate, but claims that it is uniquely superior for sleep are not firmly established."
     },
     {
-      "id": "magnesium-glycinate-worth-it-sleep",
-      "claim": "Is Magnesium Glycinate Worth It for Sleep?",
-      "aliases": [
-        "Is Magnesium Glycinate Worth It for Sleep",
-        "magnesium glycinate worth it sleep",
-        "Magnesium Glycinate Worth It for Sleep",
-        "magnesium glycinate sleep",
-        "magnesium help sleep",
-        "magnesium for sleep",
-        "does magnesium help sleep"
-      ],
-      "keywords": [
-        "magnesium",
-        "glycinate",
-        "sleep"
-      ],
-      "category": "Worth It?",
-      "parent_url": "/worth-it/",
-      "evidence": "LIMITED / MIXED",
-      "supported": "Randomized evidence on magnesium for sleep suggests possible modest benefits in some adults, but results vary and the overall evidence base is still limited. A 2025 placebo-controlled trial of magnesium bisglycinate found a small improvement in insomnia severity over four weeks.",
-      "uncertain": "It is still unclear how much benefit is specific to glycinate/bisglycinate, which people are most likely to respond, and whether benefits persist long term.",
-      "verdict": "Possibly worth trying for some people with poor sleep, especially when magnesium intake is low, but it is not a proven or universal sleep treatment.",
-      "takeaway": "Do not pay a large premium because a product promises a dramatic sleep effect. If you choose magnesium glycinate, treat it as a modest experiment rather than a replacement for established sleep strategies or professional evaluation of persistent insomnia.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/magnesium-glycinate-worth-it-sleep/",
-      "title": "Is Magnesium Glycinate Worth It for Sleep?",
-      "description": "Magnesium glycinate is heavily marketed for sleep. Here is what the evidence supports, what remains uncertain, and whether the cost is justified.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "hype_gap": {
-        "level": "Moderate",
-        "explanation": "There is some support or a plausible use case, but common claims can overstate certainty or benefit."
-      },
-      "buy": {
-        "purpose": "Is Magnesium Glycinate Worth It for Sleep?",
-        "benefit": "Modest",
-        "cost": "Varies",
-        "verdict": "Maybe",
-        "before_you_buy": "Possibly worth trying for some people with poor sleep, especially when magnesium intake is low, but it is not a proven or universal sleep treatment."
-      },
-      "verdict_history": [],
-      "follow_id": "magnesium-glycinate-worth-it-sleep",
-      "current_verdict": "Possibly worth trying for some people with poor sleep, especially when magnesium intake is low, but it is not a proven or universal sleep treatment.",
-      "better_alternative": {
-        "consider": "Prioritize established sleep strategies; treat magnesium glycinate as a modest optional experiment rather than a replacement.",
-        "why": "The reviewed verdict does not support paying a large premium for dramatic sleep claims.",
-        "url": "/articles/magnesium-glycinate-worth-it-sleep/",
-        "cta": "LEARN MORE →"
-      }
-    },
-    {
       "id": "magnesium-sleep-evidence",
       "claim": "Does Magnesium Actually Help You Sleep Better?",
       "aliases": [
@@ -1967,46 +1525,6 @@
         "url": "/articles/magnesium-sleep-evidence/",
         "cta": "LEARN MORE →"
       }
-    },
-    {
-      "id": "magnesium-sleep-what-evidence-says",
-      "claim": "Does Magnesium Actually Help You Sleep?",
-      "aliases": [
-        "Does Magnesium Actually Help You Sleep",
-        "magnesium sleep what evidence says",
-        "Magnesium Actually Help You Sleep",
-        "magnesium sleep evidence says help",
-        "magnesium help sleep",
-        "magnesium for sleep",
-        "does magnesium help sleep",
-        "magnesium glycinate sleep"
-      ],
-      "keywords": [
-        "magnesium",
-        "sleep",
-        "evidence",
-        "says",
-        "help"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "LIMITED",
-      "supported": "Maybe for some people, but the evidence is not strong enough to promise better sleep to everyone. Reviews of randomized trials have found small possible improvements in older adults, while also emphasizing low-quality and limited evidence.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Magnesium may help some people, particularly when intake is low, but it should not be presented as a proven general treatment for insomnia. Sleep habits and evaluation of persistent sleep problems matter more.",
-      "takeaway": "Magnesium may help some people, particularly when intake is low, but it should not be presented as a proven general treatment for insomnia. Sleep habits and evaluation of persistent sleep problems matter more.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/magnesium-sleep-what-evidence-says/",
-      "title": "Does Magnesium Actually Help You Sleep?",
-      "description": "Magnesium is heavily marketed for sleep. Human trials suggest possible benefit in some groups, but the evidence is limited and inconsistent.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "hype_gap": {
-        "level": "Moderate",
-        "explanation": "There is some support or a plausible use case, but common claims can overstate certainty or benefit."
-      },
-      "verdict_history": [],
-      "follow_id": "magnesium-sleep-what-evidence-says",
-      "current_verdict": "Magnesium may help some people, particularly when intake is low, but it should not be presented as a proven general treatment for insomnia. Sleep habits and evaluation of persistent sleep problems matter more."
     },
     {
       "id": "massage-guns-worth-it",
@@ -2110,40 +1628,6 @@
       "verdict_history": [],
       "follow_id": "menopause-supplements-evidence",
       "current_verdict": "Menopause supplements should not receive one blanket score. Some ingredients have narrow evidence for specific outcomes; many broad marketing claims remain uncertain."
-    },
-    {
-      "id": "morning-light-improve-sleep",
-      "claim": "Does Morning Light Actually Improve Sleep?",
-      "aliases": [
-        "Does Morning Light Actually Improve Sleep",
-        "morning light improve sleep",
-        "Morning Light Actually Improve Sleep"
-      ],
-      "keywords": [
-        "morning",
-        "light",
-        "improve",
-        "sleep"
-      ],
-      "category": "Evidence Index",
-      "parent_url": "/evidence-index/",
-      "evidence": "MODERATE",
-      "supported": "Light strongly influences the circadian system that helps regulate sleep and wake timing. Morning light can shift the body clock earlier and reinforce a stable day-night signal. Whether that translates into better sleep depends on timing, intensity, duration and the person’s existing schedule.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Getting bright light early in your waking day is a sensible circadian habit, especially if mornings are dim and evenings are bright. It can support sleep timing, but it is not a universal cure for insomnia.",
-      "takeaway": "Getting bright light early in your waking day is a sensible circadian habit, especially if mornings are dim and evenings are bright. It can support sleep timing, but it is not a universal cure for insomnia.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/morning-light-improve-sleep/",
-      "title": "Does Morning Light Actually Improve Sleep?",
-      "description": "Morning light is a powerful timing cue for the circadian system, but “10 minutes of sunlight fixes sleep” is an oversimplification.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "hype_gap": {
-        "level": "Moderate",
-        "explanation": "There is some support or a plausible use case, but common claims can overstate certainty or benefit."
-      },
-      "verdict_history": [],
-      "follow_id": "morning-light-improve-sleep",
-      "current_verdict": "Getting bright light early in your waking day is a sensible circadian habit, especially if mornings are dim and evenings are bright. It can support sleep timing, but it is not a universal cure for insomnia."
     },
     {
       "id": "morning-light-sleep",
@@ -2613,41 +2097,6 @@
       "current_verdict": "Supported"
     },
     {
-      "id": "protein-glp1-without-shakes",
-      "claim": "Can You Get Enough Protein on a GLP-1 Without Protein Shakes?",
-      "aliases": [
-        "Can You Get Enough Protein on a GLP-1 Without Protein Shakes",
-        "protein glp1 without shakes",
-        "You Get Enough Protein on a GLP-1 Without Protein Shakes",
-        "protein glp1 without shakes get enough glp 1"
-      ],
-      "keywords": [
-        "protein",
-        "glp1",
-        "without",
-        "shakes",
-        "get",
-        "enough",
-        "glp",
-        "1"
-      ],
-      "category": "GLP-1 Nutrition & Muscle",
-      "parent_url": "/glp1-nutrition-muscle/",
-      "evidence": "STRONG FOR FOOD-FIRST FEASIBILITY",
-      "supported": "Yes. Protein shakes are a convenience tool, not a requirement of GLP-1 treatment. The real question is whether reduced appetite makes it difficult for you to get enough protein from the amount of food you can comfortably eat.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "You can meet protein needs on a GLP-1 without shakes. Use protein powder when it solves a real appetite or convenience problem, not because the medication requires it.",
-      "takeaway": "You can meet protein needs on a GLP-1 without shakes. Use protein powder when it solves a real appetite or convenience problem, not because the medication requires it.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/protein-glp1-without-shakes/",
-      "title": "Can You Get Enough Protein on a GLP-1 Without Protein Shakes?",
-      "description": "Protein powder is convenient, not compulsory. A food-first approach can work if smaller meals still add up to enough protein across the day.",
-      "image": "/photos/4939431/pexels-photo-4939431.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "verdict_history": [],
-      "follow_id": "protein-glp1-without-shakes",
-      "current_verdict": "You can meet protein needs on a GLP-1 without shakes. Use protein powder when it solves a real appetite or convenience problem, not because the medication requires it."
-    },
-    {
       "id": "protein-menopause-what-changes",
       "claim": "Protein and Menopause: What Changes — and What Doesn’t?",
       "aliases": [
@@ -2742,77 +2191,6 @@
         "consider": "Use protein-rich food as the foundation; use powder when it solves a real convenience, appetite or intake problem.",
         "why": "That is the practical conclusion of Fitness World’s reviewed food-vs-powder investigation.",
         "url": "/articles/protein-powder-vs-food/",
-        "cta": "LEARN MORE →"
-      }
-    },
-    {
-      "id": "protein-shakes-on-glp1",
-      "claim": "Do You Need Protein Shakes While Taking a GLP-1?",
-      "aliases": [
-        "Do You Need Protein Shakes While Taking a GLP-1",
-        "protein shakes on glp1",
-        "You Need Protein Shakes While Taking a GLP-1",
-        "protein shakes glp1 glp 1"
-      ],
-      "keywords": [
-        "protein",
-        "shakes",
-        "glp1",
-        "glp",
-        "1"
-      ],
-      "category": "GLP-1 Nutrition & Muscle",
-      "parent_url": "/glp1-nutrition-muscle/",
-      "evidence": "MODERATE",
-      "supported": "Protein shakes can be worth it on GLP-1 therapy when appetite or convenience makes food difficult. They are optional, not required.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Protein shakes can be worth it on GLP-1 therapy when appetite or convenience makes food difficult. They are optional, not required.",
-      "takeaway": "Protein shakes can be worth it on GLP-1 therapy when appetite or convenience makes food difficult. They are optional, not required.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/protein-shakes-on-glp1/",
-      "title": "Do You Need Protein Shakes While Taking a GLP-1?",
-      "description": "A shake can solve a convenience problem. It is not a mandatory companion product for GLP-1 medication.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "verdict_history": [],
-      "follow_id": "protein-shakes-on-glp1",
-      "current_verdict": "Protein shakes can be worth it on GLP-1 therapy when appetite or convenience makes food difficult. They are optional, not required."
-    },
-    {
-      "id": "protein-timing-after-40",
-      "claim": "Protein Timing After 40: Does It Matter?",
-      "aliases": [
-        "Protein Timing After 40: Does It Matter",
-        "protein timing after 40",
-        "protein timing 40 matter",
-        "protein after 40",
-        "protein after 50",
-        "do i need more protein after 50"
-      ],
-      "keywords": [
-        "protein",
-        "timing",
-        "40",
-        "matter"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "MODERATE",
-      "supported": "Protein timing matters at the margins. Total intake, food quality and progressive training matter more.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Protein timing matters at the margins. Total intake, food quality and progressive training matter more.",
-      "takeaway": "Protein timing matters at the margins. Total intake, food quality and progressive training matter more.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/protein-timing-after-40/",
-      "title": "Protein Timing After 40: Does It Matter?",
-      "description": "Total daily protein and resistance training do most of the heavy lifting. Timing can help, but it should organize a good diet rather than distract from one.",
-      "image": "/assets/images/article-creatine-strength-muscle-evidence-unique-library.webp",
-      "verdict_history": [],
-      "follow_id": "protein-timing-after-40",
-      "current_verdict": "Protein timing matters at the margins. Total intake, food quality and progressive training matter more.",
-      "better_alternative": {
-        "consider": "Prioritize total protein intake, food quality and progressive resistance training before optimizing timing.",
-        "why": "The reviewed takeaway says timing matters at the margins while total intake and training matter more.",
-        "url": "/articles/protein-timing-after-40/",
         "cta": "LEARN MORE →"
       }
     },
@@ -2953,42 +2331,6 @@
       "verdict_history": [],
       "follow_id": "red-light-therapy-devices-worth-it",
       "current_verdict": "Red-light therapy is not pseudoscience, but neither is every red-light device evidence-based. The product and the claim have to match the research."
-    },
-    {
-      "id": "regain-muscle-after-50",
-      "claim": "Can You Regain Muscle You've Lost After 50?",
-      "aliases": [
-        "Can You Regain Muscle You've Lost After 50",
-        "regain muscle after 50",
-        "You Regain Muscle You've Lost After 50",
-        "regain muscle 50 ve lost"
-      ],
-      "keywords": [
-        "regain",
-        "muscle",
-        "50",
-        "ve",
-        "lost"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "STRONG",
-      "supported": "Yes. Aging can make muscle gain slower and less predictable, but it does not switch off the ability to adapt. Randomized trials in older adults consistently show that resistance training can increase strength, and pooled research shows measurable hypertrophy at the whole-muscle and muscle-fiber level.",
-      "uncertain": "The evidence applies to the specific outcome and population reviewed here; individual results and circumstances can differ.",
-      "verdict": "Muscle lost after 50 can often be rebuilt. Progressive resistance training is the main lever; adequate protein, energy intake and time support the process.",
-      "takeaway": "Muscle lost after 50 can often be rebuilt. Progressive resistance training is the main lever; adequate protein, energy intake and time support the process.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/regain-muscle-after-50/",
-      "title": "Can You Regain Muscle You've Lost After 50?",
-      "description": "Muscle lost through age, inactivity or a long break is not automatically gone for good. Older muscle can still respond to progressive resistance training.",
-      "image": "/photos/4587427/pexels-photo-4587427.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "hype_gap": {
-        "level": "High",
-        "explanation": "The popular or marketing framing goes further than the reviewed evidence supports."
-      },
-      "verdict_history": [],
-      "follow_id": "regain-muscle-after-50",
-      "current_verdict": "Muscle lost after 50 can often be rebuilt. Progressive resistance training is the main lever; adequate protein, energy intake and time support the process."
     },
     {
       "id": "resistance-bands-vs-weights-after-40",
@@ -3277,42 +2619,6 @@
       "current_verdict": "Soluble and insoluble are useful concepts, not competing teams. Variety and total intake matter more for most people."
     },
     {
-      "id": "strength-training-after-menopause",
-      "claim": "Strength Training After Menopause: What Actually Matters?",
-      "aliases": [
-        "Strength Training After Menopause: What Actually Matters",
-        "strength training after menopause",
-        "strength training menopause matters"
-      ],
-      "keywords": [
-        "strength",
-        "training",
-        "menopause",
-        "matters"
-      ],
-      "category": "Stay Strong After 40",
-      "parent_url": "/stay-strong/",
-      "evidence": "STRONG",
-      "supported": "Trials and meta-analyses in older adults consistently show that resistance training improves strength and physical function. The exact program matters less than progressive loading, enough weekly work and consistency.",
-      "uncertain": "Joint pain, osteoporosis risk, pelvic-floor symptoms and long training layoffs can change exercise selection. Those are reasons to individualize the program, not reasons to avoid strength work altogether.",
-      "verdict": "Strength training remains one of the highest-value habits after menopause for preserving strength and capability. Start with a manageable program and progress it rather than chasing a menopause-specific workout gimmick.",
-      "takeaway": "Strength training remains one of the highest-value habits after menopause for preserving strength and capability. Start with a manageable program and progress it rather than chasing a menopause-specific workout gimmick.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/strength-training-after-menopause/",
-      "title": "Strength Training After Menopause: What Actually Matters?",
-      "description": "The useful question is not whether women can get stronger after menopause. They can. The question is how to train in a way that protects strength, muscle and function over time.",
-      "image": "/assets/images/female-fitness-hero.webp",
-      "verdict_history": [],
-      "follow_id": "strength-training-after-menopause",
-      "current_verdict": "Strength training remains one of the highest-value habits after menopause for preserving strength and capability. Start with a manageable program and progress it rather than chasing a menopause-specific workout gimmick.",
-      "better_alternative": {
-        "consider": "Use a manageable progressive strength program instead of chasing menopause-specific workout gimmicks.",
-        "why": "That direction is stated in the reviewed Fitness World takeaway.",
-        "url": "/articles/strength-training-after-menopause/",
-        "cta": "LEARN MORE →"
-      }
-    },
-    {
       "id": "strength-training-frequency-results",
       "claim": "How Often Should You Strength Train to Actually See Results?",
       "aliases": [
@@ -3345,39 +2651,6 @@
       "verdict_history": [],
       "follow_id": "strength-training-frequency-results",
       "current_verdict": "For general health, train the major muscle groups on at least 2 days each week. Progress gradually and choose a schedule you can recover from and repeat consistently."
-    },
-    {
-      "id": "strength-training-on-glp1",
-      "claim": "Strength Training While Taking GLP-1s: Why It Matters",
-      "aliases": [
-        "Strength Training While Taking GLP-1s: Why It Matters",
-        "strength training on glp1",
-        "strength training glp1 glp 1s why matters"
-      ],
-      "keywords": [
-        "strength",
-        "training",
-        "glp1",
-        "glp",
-        "1s",
-        "why",
-        "matters"
-      ],
-      "category": "GLP-1 Nutrition & Muscle",
-      "parent_url": "/glp1-nutrition-muscle/",
-      "evidence": "STRONG",
-      "supported": "This rating applies to the specific claim examined on this page. Different outcomes can have different levels of evidence.",
-      "uncertain": "The size of the benefit, who is most likely to benefit, and how well findings generalize beyond the studied populations remain important limitations.",
-      "verdict": "During GLP-1 treatment, strength training is a muscle-preservation tool first and a calorie-burning tool second.",
-      "takeaway": "During GLP-1 treatment, strength training is a muscle-preservation tool first and a calorie-burning tool second.",
-      "last_reviewed": "August 2026",
-      "url": "/articles/strength-training-on-glp1/",
-      "title": "Strength Training While Taking GLP-1s: Why It Matters",
-      "description": "When body weight is falling, resistance training gives the body a reason to keep muscle. That is a different job from simply burning more calories.",
-      "image": "/assets/images/article-new-strength-frequency.webp",
-      "verdict_history": [],
-      "follow_id": "strength-training-on-glp1",
-      "current_verdict": "During GLP-1 treatment, strength training is a muscle-preservation tool first and a calorie-burning tool second."
     },
     {
       "id": "supplements-women-after-40",
@@ -4433,7 +3706,7 @@
       "takeaway": "Collagen has a reasonable evidence case for some joint and skin outcomes. It is a weaker choice if the main goal is building or preserving muscle.",
       "verdict": "Collagen has a reasonable evidence case for some joint and skin outcomes. It is a weaker choice if the main goal is building or preserving muscle.",
       "hype_gap": null,
-      "url": "/articles/collagen-joints-skin-muscle-evidence/",
+      "url": "/articles/collagen-powders-worth-it/",
       "last_reviewed": "August 2026"
     },
     {
@@ -4461,7 +3734,7 @@
       "takeaway": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste.",
       "verdict": "If both products deliver an equivalent amount of creatine monohydrate, the active ingredient is doing the work. Powder is usually the simpler benchmark; gummies mainly compete on convenience and taste.",
       "hype_gap": null,
-      "url": "/articles/creatine-gummies-vs-powder/",
+      "url": "/articles/are-creatine-gummies-worth-it/",
       "last_reviewed": "August 2026"
     },
     {
